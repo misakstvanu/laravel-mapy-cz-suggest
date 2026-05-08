@@ -16,7 +16,7 @@
     "extra": {
         "laravel": {
             "providers": [
-                "Zskauting\\MapySuggest\\MapySuggestServiceProvider"
+                "Misakstvanu\\MapySuggest\\MapySuggestServiceProvider"
             ]
         }
     },
