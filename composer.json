@@ -1,0 +1,26 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "misakstvanu/laravel-mapy-cz-suggest",
+    "description": "Laravel proxy package for the Mapy.cz Suggest API (address autocomplete)",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Misakstvanu\\MapySuggest\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Zskauting\\MapySuggest\\MapySuggestServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
+
+
